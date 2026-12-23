@@ -1,8 +1,10 @@
 ## Foundational Model of Anatomy · Independent study guide
 
-[Open Foundational Model of Anatomy · Hand in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#fma-hand) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fma/) · [Publisher resource](https://github.com/uw-sig/FMA)
+[Explore Foundational Model of Anatomy in WebVOWL](https://webvowl.thompsonaxiomata.com/#fma-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#fma-hand) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fma/) · [Publisher resource](https://github.com/uw-sig/FMA)
 
-Explore the bones of the hand in an anatomical model. The viewer presents a selected branch.
+5.1.0 · 2026-05-15 · University of Washington, Structural Informatics Group. Main FMA OWL release. Optional individual representations are separate. [Publisher download](https://media.githubusercontent.com/media/uw-sig/FMA/5.1.0/fma.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+Explore anatomical structures in the FMA release. The separate hand extract illustrates part relationships.
 
 ```mermaid
 flowchart LR
