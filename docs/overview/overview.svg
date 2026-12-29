@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 883" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Foundational Model of Anatomy (FMA) architecture</title>
+<desc id="d">Anatomy: Cardinal organ part, Anatomical cluster, Immaterial anatomical entity, Cardinal tissue part, Portion of tissue, Anatomical set, Organ, Developmental structure, Subdivision of cardinal body part, Cell, Cardinal cell part, Organ system subdivision</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Foundational Model of Anatomy (FMA)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Human anatomy, from the whole body to the cell</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">104,721 classes · 168 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="593.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="593.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Anatomy</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches</text>
+<path d="M799.0 308.0L799.0 328.2Q799.0 337.2 799.0 346.2L799.0 454.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 308.0L799.0 328.2Q799.0 337.2 799.0 346.2L799.0 454.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 454.0L835.0 375.4Q835.0 366.4 844.0 366.4L1112.0 366.4Q1121.0 366.4 1121.0 357.4L1121.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 454.0L835.0 375.4Q835.0 366.4 844.0 366.4L1112.0 366.4Q1121.0 366.4 1121.0 357.4L1121.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M827.0 308.0L827.0 386.6Q827.0 395.6 836.0 395.6L1148.0 395.6Q1157.0 395.6 1157.0 386.6L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M827.0 308.0L827.0 386.6Q827.0 395.6 836.0 395.6L1148.0 395.6Q1157.0 395.6 1157.0 386.6L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 566.0L1175.0 592.5Q1175.0 601.5 1166.0 601.5L818.0 601.5Q809.0 601.5 809.0 592.5L809.0 566.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 566.0L1175.0 592.5Q1175.0 601.5 1166.0 601.5L818.0 601.5Q809.0 601.5 809.0 592.5L809.0 566.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M755.0 308.0L755.0 357.4Q755.0 366.4 746.0 366.4L478.0 366.4Q469.0 366.4 469.0 375.4L469.0 454.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M755.0 308.0L755.0 357.4Q755.0 366.4 746.0 366.4L478.0 366.4Q469.0 366.4 469.0 375.4L469.0 454.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1523.0 308.0L1523.0 415.8Q1523.0 424.8 1514.0 424.8L872.0 424.8Q863.0 424.8 863.0 415.8L863.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1523.0 308.0L1523.0 415.8Q1523.0 424.8 1514.0 424.8L872.0 424.8Q863.0 424.8 863.0 415.8L863.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 454.0L1183.0 342.2Q1183.0 337.2 1188.0 337.2L1188.0 337.2Q1193.0 337.2 1193.0 332.2L1193.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 454.0L1183.0 342.2Q1183.0 337.2 1188.0 337.2L1188.0 337.2Q1193.0 337.2 1193.0 332.2L1193.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1559.0 308.0L1559.0 357.4Q1559.0 366.4 1550.0 366.4L1238.0 366.4Q1229.0 366.4 1229.0 357.4L1229.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1559.0 308.0L1559.0 357.4Q1559.0 366.4 1550.0 366.4L1238.0 366.4Q1229.0 366.4 1229.0 357.4L1229.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M443.0 308.0L443.0 332.2Q443.0 337.2 438.0 337.2L438.0 337.2Q433.0 337.2 433.0 342.2L433.0 454.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 308.0L443.0 332.2Q443.0 337.2 438.0 337.2L438.0 337.2Q433.0 337.2 433.0 342.2L433.0 454.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="735.8" y="326.2" width="126.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="799.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">regional part of</text>
+<rect x="928.6" y="355.4" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="978.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">nerve supply</text>
+<rect x="918.5" y="384.6" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="400.1" font-size="13" fill="#8a4315" text-anchor="middle">constitutional part</text>
+<rect x="963.3" y="590.5" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="606.0" font-size="13" fill="#8a4315" text-anchor="middle">member</text>
+<rect x="538.5" y="355.4" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="612.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">constitutional part</text>
+<rect x="1109.1" y="413.8" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1193.0" y="429.3" font-size="13" fill="#8a4315" text-anchor="middle">constitutional part of</text>
+<rect x="1159.3" y="326.2" width="57.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1188.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">member</text>
+<rect x="1310.1" y="355.4" width="167.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1394.0" y="370.9" font-size="13" fill="#8a4315" text-anchor="middle">constitutional part of</text>
+<rect x="374.8" y="326.2" width="126.4" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="438.0" y="341.7" font-size="13" fill="#8a4315" text-anchor="middle">regional part of</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Cardinal organ part</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">43,219</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >Organ region</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >Organ component</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >Region of organ component</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Anatomical cluster</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">20,594</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >Cell part cluster</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >Organ part cluster</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >Anatomical junction</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="219.0" font-size="13" fill="#fff" font-weight="700">Immaterial anatomical…</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14,015</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >Anatomical boundary entity</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >Anatomical space</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >Set of immaterial anatomical ent…</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Cardinal tissue part</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">5,377</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >Tissue component of lamellar bone</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >Subdivision of lamina of cerebra…</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >Tissue component of epithelium</text>
+<rect x="325.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Portion of tissue</text>
+<text x="549.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4,701</text>
+<text x="337.0" y="508.0" font-size="13.5" fill="#19242d" >Portion of connective tissue</text>
+<text x="337.0" y="529.0" font-size="13.5" fill="#19242d" >Portion of epithelium</text>
+<text x="337.0" y="550.0" font-size="13.5" fill="#19242d" >Portion of muscle tissue</text>
+<rect x="1057.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Anatomical set</text>
+<text x="1281.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4,408</text>
+<text x="1069.0" y="508.0" font-size="13.5" fill="#19242d" >Set of organ parts</text>
+<text x="1069.0" y="529.0" font-size="13.5" fill="#19242d" >Set of anatomical clusters</text>
+<text x="1069.0" y="550.0" font-size="13.5" fill="#19242d" >Set of organs</text>
+<rect x="691.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="477.0" font-size="15" fill="#fff" font-weight="700">Organ</text>
+<text x="915.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">4,114</text>
+<text x="703.0" y="508.0" font-size="13.5" fill="#19242d" >Solid organ</text>
+<text x="703.0" y="529.0" font-size="13.5" fill="#19242d" >Cavitated organ</text>
+<rect x="1423.0" y="454.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 464.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="477.0" font-size="13" fill="#fff" font-weight="700">Developmental structure</text>
+<text x="1647.0" y="477.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,811</text>
+<text x="1435.0" y="508.0" font-size="13.5" fill="#19242d" >Developmental tissue</text>
+<text x="1435.0" y="529.0" font-size="13.5" fill="#19242d" >Cardinal subdivision of developm…</text>
+<text x="1435.0" y="550.0" font-size="13.5" fill="#19242d" >Developmental organ</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="337.0" y="660.0" font-size="13" fill="#fff" font-weight="700">Subdivision of cardinal…</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,271</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >Limb region</text>
+<text x="337.0" y="712.0" font-size="13.5" fill="#19242d" >Subdivision of body proper</text>
+<text x="337.0" y="733.0" font-size="13.5" fill="#19242d" >Subdivision of head</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Cell</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,059</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >Nucleated cell</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >Non-nucleated cell</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Cardinal cell part</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">971</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >Cell component</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >Cell region</text>
+<text x="1069.0" y="733.0" font-size="13.5" fill="#19242d" >Region of cell component</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Organ system subdivision</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">710</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >Subdivision of integument</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >Subdivision of skeletal system</text>
+<text x="1435.0" y="733.0" font-size="13.5" fill="#19242d" >Subdivision of musculoskeletal s…</text>
+<text x="46.0" y="807.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 803.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="807.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="807.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 827.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="855.0" font-size="13" fill="#4c5d69" >Source: FMA 5.1.0, University of Washington</text>
+</svg>

@@ -5,3 +5,5 @@ The Foundational Model of Anatomy Ontology (FMA) is an evolving computer-based k
 The main fma classes are in fma.owl, which can be loaded directly into Protege. The file pun_fma.owl provides fma puns, which are OWL individuals corresponding to OWL classes. These can either be loaded on top of fma.owl, or can be loaded first into Protege, and will in turn import fma.owl. The puns are automatically derived from fma.owl in order to make SparQL queries easier, but are not an essential component of the FMA. 
 
 For more information see the [Foundational Model of Anatomy](http://si.washington.edu/info-books/project-details/foundational-model-of-anatomy/) info book. For supplementary FMA resources see the [Summary of FMA Resources](http://si.washington.edu/info-books/project-details/foundational-model-of-anatomy/summary-of-fma-resources/) page in that book.
+
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
