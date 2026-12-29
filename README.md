@@ -1,6 +1,6 @@
 ## Foundational Model of Anatomy · Independent study guide
 
-[Explore Foundational Model of Anatomy in WebVOWL](https://webvowl.thompsonaxiomata.com/#fma-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#fma-hand) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fma/) · [Publisher resource](https://github.com/uw-sig/FMA)
+[Explore Foundational Model of Anatomy in WebVOWL](https://webvowl.thompsonaxiomata.com/#fma-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#fma-hand) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fma/) · [Publisher resource](https://github.com/uw-sig/FMA) · [Official project page](https://bime.uw.edu/research/foundational-model-of-anatomy)
 
 5.1.0 · 2026-05-15 · University of Washington, Structural Informatics Group. Main FMA OWL release. Optional individual representations are separate. [Publisher download](https://media.githubusercontent.com/media/uw-sig/FMA/5.1.0/fma.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
