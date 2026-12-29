@@ -1,8 +1,12 @@
-## Foundational Model of Anatomy · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Foundational Model of Anatomy · Independent study guide
 
 [Explore Foundational Model of Anatomy in WebVOWL](https://webvowl.thompsonaxiomata.com/#fma-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#fma-hand) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/fma/) · [Publisher resource](https://github.com/uw-sig/FMA)
 
 5.1.0 · 2026-05-15 · University of Washington, Structural Informatics Group. Main FMA OWL release. Optional individual representations are separate. [Publisher download](https://media.githubusercontent.com/media/uw-sig/FMA/5.1.0/fma.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Foundational Model of Anatomy (FMA) architecture: anatomy"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/FMA/"><img src="https://raw.githubusercontent.com/thompson-axiomata/FMA/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Foundational Model of Anatomy, 32 of its best-connected classes"></a></p>
 
