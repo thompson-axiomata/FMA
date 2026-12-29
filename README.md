@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [uw-sig/FMA](https://github.com/uw-sig/FMA) at [`c6f70808ba`](https://github.com/uw-sig/FMA/commit/c6f70808ba2859b88cb0b8362c34fa9017c6f96a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [uw-sig/FMA](https://github.com/uw-sig/FMA) at [`c6f70808ba`](https://github.com/uw-sig/FMA/commit/c6f70808ba2859b88cb0b8362c34fa9017c6f96a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
